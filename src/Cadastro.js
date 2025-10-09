@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import backgroundImage from './assets/garritano.jpg';
+import backgroundImage from './Imagens/garritano.jpg';
 
 const Cadastro = ({ navigateTo }) => {
   const [nome, setNome] = useState('');

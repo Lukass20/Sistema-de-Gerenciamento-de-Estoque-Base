@@ -1,5 +1,5 @@
 import React from 'react';
-import backgroundImage from './assets/garritano.jpg';
+import backgroundImage from './Imagens/garritano.jpg';
 
 const RelatorioEstoque = ({ goBack }) => {
   const styles = {

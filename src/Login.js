@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import backgroundImage from './assets/garritano.jpg';
-import logoImage from './assets/logo.png';
+import backgroundImage from './Imagens/garritano.jpg';
+import logoImage from './Imagens/logo.png';
 
 const Login = ({ onLoginSuccess, navigateTo }) => {
   const [usuario, setUsuario] = useState('');
